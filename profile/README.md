@@ -41,13 +41,14 @@ standards-based software ecosystem. Project names link to their documentation.
 ### Imaging data
 
 - **[dicomqc](https://cnag-biomedical-informatics.github.io/dicomqc/)**
-  audits DICOM metadata de-identification and research-release readiness.
+  audits DICOM metadata de-identification and research-release readiness
+  *(Manuscript in preparation)*.
 
 ### Research data platforms
 
 - **[OmicsDM](https://cnag-biomedical-informatics.github.io/omicsdm-documentation/)**
   stores and shares processed omics data with associated pheno-clinical
-  information.
+  information *(Manuscript in preparation)*.
 - **[COHORTome](https://github.com/CNAG-Biomedical-Informatics/cohortome)** is an
   open-source workbench for governed longitudinal and multimodal cohort analysis
   *(Manuscript in preparation)*.
